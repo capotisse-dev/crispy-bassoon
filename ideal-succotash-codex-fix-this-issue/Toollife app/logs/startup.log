@@ -1,0 +1,14 @@
+Startup failure:
+
+Traceback (most recent call last):
+  File "C:\Users\spratherjr\Music\ideal-succotash-codex-fix-this-issue\Toollife app\main.py", line 46, in main
+    from app.ui_login import App
+  File "C:\Users\spratherjr\Music\ideal-succotash-codex-fix-this-issue\Toollife app\app\ui_login.py", line 18, in <module>
+    from .ui_admin import AdminUI
+  File "C:\Users\spratherjr\Music\ideal-succotash-codex-fix-this-issue\Toollife app\app\ui_admin.py", line 7, in <module>
+    from .ui_cnc_analyzer import CNCAnalyzerUI
+  File "C:\Users\spratherjr\Music\ideal-succotash-codex-fix-this-issue\Toollife app\app\ui_cnc_analyzer.py", line 28, in <module>
+    from .db import (
+    ...<15 lines>...
+    )
+ImportError: cannot import name 'list_cnc_programs' from 'app.db' (C:\Users\spratherjr\Music\ideal-succotash-codex-fix-this-issue\Toollife app\app\db.py)
